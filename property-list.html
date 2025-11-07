@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book to Stay - Bentonville Lodging Company</title>
+    <!-- External CSS Libraries -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dynalight&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link href="css/main.css" rel="stylesheet" />
+    <link href="css/header.css" rel="stylesheet" />
+    <link href="css/footer.css" rel="stylesheet" />
+    <style>
+
+      .section-title {
+        font-size: 3.2rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 30px;
+        line-height: 1.2;
+        font-family: "Playfair Display", serif;
+      }
+/* Properties Section */
+.properties-section {
+    padding-bottom: 100px;
+    margin-top: 100px;
+    background: var(--background-light);
+}
+
+/* Initial state for animation */
+.property-card {
+    
+    transform: translateY(2px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.section-header {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    color: var(--grey-dark);
+    font-size: 1rem;
+    max-width: 70%;
+    margin: 0 auto;
+}
+
+.property-card {
+    background: var(--text-light);
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+.property-image {
+    height: 375px;
+    position: relative;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.property-content {
+    padding: 20px;
+    position: relative;
+}
+
+.property-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.property-description {
+    color: var(--grey-dark);
+    margin-bottom: 10px;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.property-price {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.property-details {
+    display: flex;
+    gap: 20px;
+    color: #666;
+    font-size: 0.9rem;
+    justify-content: space-between;
+}
+
+.property-detail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+    </style>
+  </head>
+  <body>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+     <!-- Properties Section -->
+    <section class="properties-section" id="properties">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Properties</h2>
+                <p class="section-subtitle">Where you stay matters; enjoy our hand-picked selection of places to stay in and around Bentonville, AR,</p>
+
+  <p class="section-subtitle"> that gives you access to world-class Mountain Biking, incredible dining, small-town charm, and more! From luxury to affordability find your base camp in Northwest Arkansas today!</p>
+            </div>
+            <div class="row">
+               <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="/attachments_2025-09-11_2019/attachments/ovo logo png flavicon.png" alt="The Guesthouse">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">The Guesthouse</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="WhatsApp Image 2025-08-07 at 7.40.39 PM.jpeg" alt="Eclectic Retreat">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Eclectic Retreat</h3>
+                            <p class="property-description">Modern & Stylish Woodland Escape with Hot Tub and Treetop Views</p>
+                            <p class="property-price">Starting at $278 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>2 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="WhatsApp Image 2025-08-07 at 7.41.30 PM.jpeg" alt="7th St. Trailhead">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">7th St. Trailhead</h3>
+                            <p class="property-description">Classic Farmhouse Charm with Gym, Music Den & Natural Views</p>
+                            <p class="property-price">Starting at $229 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>1.5 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="WhatsApp Image 2025-08-07 at 7.41.30 PM.jpeg" alt="7th St. Trailhead">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">7th St. Trailhead</h3>
+                            <p class="property-description">Classic Farmhouse Charm with Gym, Music Den & Natural Views</p>
+                            <p class="property-price">Starting at $229 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>1.5 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="WhatsApp Image 2025-08-07 at 7.41.30 PM.jpeg" alt="7th St. Trailhead">
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">7th St. Trailhead</h3>
+                            <p class="property-description">Classic Farmhouse Charm with Gym, Music Den & Natural Views</p>
+                            <p class="property-price">Starting at $229 / night</p>
+                            <div class="property-details">
+                                <div class="property-detail">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Bentonville, Arkansas</span>
+                                </div>
+                            </div>
+                            <div class="property-details mt-3" style="border-top: 1px solid rgba(0,0,0,0.1); padding-top: 15px;">
+                                <div class="property-detail">
+                                    <i class="fas fa-users"></i>
+                                    <span>6 guests</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="property-detail">
+                                    <i class="fas fa-bath"></i>
+                                    <span>1.5 baths</span>
+                                </div>
+                            </div>
+                            <!-- <a href="#" class="view-property-btn">View Details <i class="fas fa-arrow-right ms-1"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="/propety.html" class="btn btn-outline-dark py-3 px-4">
+                    View All Properties <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+  
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+   
+    <script>
+    
+    </script>
+  </body>
+</html>

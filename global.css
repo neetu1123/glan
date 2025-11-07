@@ -1,0 +1,293 @@
+/* 
+* Ocean View Oahu - Global Styles
+* Based on guide.md design requirements
+*/
+
+/* Import the required fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* 
+* Base Styles
+* ---------------------------------------------
+*/
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--white);
+}
+
+/* 
+* Typography
+* ---------------------------------------------
+*/
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  margin-top: 0;
+  color: var(--deep-blue);
+  line-height: 1.3;
+}
+
+h1 { font-size: 3rem; font-weight: 700; }    /* 48px */
+h2 { font-size: 2.5rem; font-weight: 700; }  /* 40px */
+h3 { font-size: 2rem; font-weight: 700; }    /* 32px */
+h4 { font-size: 1.5rem; font-weight: 700; }  /* 24px */
+h5 { font-size: 1.25rem; font-weight: 400; } /* 20px */
+h6 { font-size: 1rem; font-weight: 400; }    /* 16px */
+
+p {
+  margin-bottom: 1.5rem;
+}
+
+/* 
+* Buttons
+* ---------------------------------------------
+*/
+
+.btn {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.btn-primary, .main-btn {
+  background-color: var(--sunset-gold);
+  color: var(--text-dark);
+  border: none;
+}
+
+.btn-primary:hover, .main-btn:hover {
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: var(--medium-blue);
+  color: var(--text-light);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.btn-tertiary {
+  color: var(--warm-red);
+  background-color: transparent;
+  border: 1px solid var(--warm-red);
+}
+
+.btn-tertiary:hover {
+  background-color: var(--warm-red);
+  color: var(--text-light);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+
+/* 
+* Links
+* ---------------------------------------------
+*/
+
+a {
+  color: var(--medium-blue);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--deep-blue);
+}
+
+.text-link {
+  color: var(--warm-red);
+  position: relative;
+  text-decoration: none;
+}
+
+.text-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--warm-red);
+  transition: width 0.3s ease;
+}
+
+.text-link:hover::after {
+  width: 100%;
+}
+
+/* 
+* Section Styles
+* ---------------------------------------------
+*/
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--deep-blue);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  color: var(--text-medium);
+  margin-bottom: 2.5rem;
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 
+* Cards
+* ---------------------------------------------
+*/
+
+.card {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 
+* Background Utilities
+* ---------------------------------------------
+*/
+
+.bg-primary {
+  background-color: var(--white);
+}
+
+.bg-secondary {
+  background-color: var(--off-white);
+}
+
+.bg-deep-blue {
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+}
+
+.bg-gold {
+  background-color: var(--sunset-gold);
+  color: var(--text-dark);
+}
+
+/* 
+* Text Utilities
+* ---------------------------------------------
+*/
+
+.text-primary {
+  color: var(--text-dark);
+}
+
+.text-secondary {
+  color: var(--text-medium);
+}
+
+.text-light {
+  color: var(--text-light);
+}
+
+.text-deep-blue {
+  color: var(--deep-blue);
+}
+
+.text-gold {
+  color: var(--sunset-gold);
+}
+
+.text-red {
+  color: var(--warm-red);
+}
+
+/* 
+* Responsive Typography
+* ---------------------------------------------
+*/
+
+@media (max-width: 992px) {
+  html {
+    font-size: 15px;
+  }
+
+  h1 { font-size: 2.75rem; }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.75rem; }
+  h4 { font-size: 1.25rem; }
+  
+  .section {
+    padding: 3rem 0;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.5rem; }
+  
+  .section {
+    padding: 2.5rem 0;
+  }
+  
+  .section-title {
+    margin-bottom: 1.25rem;
+  }
+  
+  .section-subtitle {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  html {
+    font-size: 14px;
+  }
+
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.5rem; }
+  
+  .section {
+    padding: 2rem 0;
+  }
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ocean View Oahu - Hawaiian Paradise</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <style>
+     /* hero */
+    .hero-section {
+      background: url("WhatsApp Image 2025-09-16 at 10.46.07 PM.jpeg") no-repeat
+        center center;
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: flex-end; /* This positions content at the bottom */
+      justify-content: center;
+      text-align: center;
+      color: var(--text-light);
+      z-index: 1;
+      padding: 0 0 80px; /* Reduced bottom padding to position content closer to bottom */
+      overflow: hidden;
+      min-height: 70%;
+    }
+
+    .main-btn {
+      background-color: var(--accent-color);
+      color: var(--text-white);
+      border: none;
+      border-radius: 800px;
+      font-family: var(--body-font);
+      font-weight: 600;
+      transition: all 0.3s ease;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .main-btn:hover {
+      background-color: var(--dark-bg);
+      color: var(--text-white);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+    }
+    @media (max-width: 767px) {
+      .hero-section {
+        background: url("/WhatsApp Image 2025-08-07 at 7.39.57 PM.jpeg")
+          no-repeat center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        height: 50vh !important;
+        min-height: 50%;
+      }
+    }
+    .banner-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.6) 50%,
+        rgba(0, 0, 0, 0.7) 100%
+      );
+      z-index: 1;
+    }
+
+    .banner-content {
+      position: relative;
+      text-align: center;
+      width: 100%;
+      color: var(--text-light);
+      z-index: 1;
+      padding: 0 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .banner-content h1 {
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+      margin-bottom: 1.5rem;
+      text-align: center;
+      font-family: var(--heading-font);
+    }
+
+    .banner-content p {
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+      margin-bottom: 2rem;
+    }
+
+    @media (max-width: 767px) {
+      .banner-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .banner-content p {
+        font-size: 1rem;
+      }
+
+      .scroll-indicator {
+        bottom: 15px;
+      }
+
+      .scroll-arrow {
+        width: 15px;
+        height: 15px;
+        border-width: 2px;
+      }
+    }
+    /* Enhanced Search Bar Styles */
+    .search-container {
+      width: 100%;
+      max-width: 1000px;
+      margin: 2rem auto 0;
+      position: relative;
+      z-index: 10;
+    }
+
+    .search-bar {
+      background: var(--dark-bg);
+      border-radius: 100px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(171, 138, 98, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .search-bar:hover {
+      /* transform: translateY(-3px); */
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .search-group {
+      flex: 1;
+      position: relative;
+      padding: 20px 5px;
+    }
+
+    .search-group:last-child {
+      flex: 0 0 auto;
+      padding: 10px 15px 10px 20px;
+    }
+
+    .search-input-wrap {
+      display: flex;
+      align-items: center;
+      padding: 0 15px;
+    }
+
+    .search-icon {
+      margin-right: 12px;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon .iconify {
+      color: var(--accent-color);
+      font-size: 24px;
+    }
+
+    .search-select {
+      border: none;
+      background: var(--dark-bg);
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text-light-bg);
+      width: 100%;
+      padding: 5px 0;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      outline: none;
+      cursor: pointer;
+      font-family: var(--body-font);
+    }
+
+    .search-select:focus {
+      box-shadow: none;
+    }
+
+    .search-divider {
+      height: 40px;
+      width: 1px;
+      background-color: rgba(171, 138, 98, 0.3);
+    }
+
+    .search-button {
+      background: var(--accent-color);
+      color: var(--text-white);
+      border: none;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 50px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+      box-shadow: 0 4px 15px rgba(34, 34, 34, 0.25);
+      font-family: var(--body-font);
+    }
+
+    .search-button:hover {
+      background: var(--dark-bg);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(34, 34, 34, 0.35);
+    }
+
+    .search-button .iconify {
+      font-size: 20px;
+    }
+
+    @media (max-width: 992px) {
+      .search-bar {
+        flex-wrap: wrap;
+      }
+
+      .search-group {
+        flex: 1 0 40%;
+      }
+
+      .search-group:last-child {
+        flex: 1 0 100%;
+        justify-content: center;
+        display: flex;
+        padding: 15px;
+      }
+
+      .search-divider {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .search-group {
+        flex: 1 0 100%;
+        padding: 15px 20px;
+        border-bottom: 1px solid #f0f0f0;
+      }
+
+      .search-button {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .search-container {
+        padding: 0 10px;
+      }
+
+      .search-bar {
+        border-radius: 8px;
+      }
+    }
+
+  </style>
+  <body>
+      <section class="hero-section d-flex align-items-center">
+      <div class="banner-overlay"></div>
+      <div class="container h-100 d-flex flex-column justify-content-center">
+        <div class="banner-content">
+          <h1 class="display-3 fw-bold">Luxury Vacation Apartments in the Heart of Dubai</h1>
+         
+        </div>
+        <div class="search-container mx-auto">
+          <form class="search-bar">
+            <div class="search-group">
+              <div class="search-input-wrap">
+                <span class="search-icon">
+                  <span
+                    class="iconify"
+                    data-icon="mdi:calendar-month-outline"
+                  ></span>
+                </span>
+                <select class="search-select">
+                  <option selected>CHECK IN</option>
+                  <option value="1">September 16, 2025</option>
+                  <option value="2">September 17, 2025</option>
+                  <option value="3">September 18, 2025</option>
+                </select>
+              </div>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-group">
+              <div class="search-input-wrap">
+                <span class="search-icon">
+                  <span
+                    class="iconify"
+                    data-icon="mdi:calendar-month-outline"
+                  ></span>
+                </span>
+                <select class="search-select">
+                  <option selected>CHECK OUT</option>
+                  <option value="1">September 20, 2025</option>
+                  <option value="2">September 21, 2025</option>
+                  <option value="3">September 22, 2025</option>
+                </select>
+              </div>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-group">
+              <div class="search-input-wrap">
+                <span class="search-icon">
+                  <span class="iconify" data-icon="mdi:bed-outline"></span>
+                </span>
+                <select class="search-select">
+                  <option selected>GUESTS</option>
+                  <option value="1">1-2 Guests</option>
+                  <option value="2">3-4 Guests</option>
+                  <option value="3">5-6 Guests</option>
+                  <option value="4">7+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="search-group">
+              <button type="submit" class="search-button">
+                <span class="iconify" data-icon="mdi:magnify"></span> SEARCH
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

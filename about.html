@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Ole Ike Bay</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dynalight&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oranienbaum&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    /* About Us Page Styles */
+    .about-hero {
+      height: 40vh;
+      background: url("../../Side-view-aerial-look-at-dock-scaled.jpg");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--text-light);
+      position: relative;
+      margin-bottom: 4rem;
+    }
+
+    .about-hero h1 {
+      font-size: 3rem;
+      font-family: var(--heading-font);
+      margin-bottom: 1rem;
+    }
+
+    /* Responsive styles for hero section */
+    @media (max-width: 768px) {
+      .about-hero {
+        height: 30vh;
+        margin-bottom: 2rem;
+      }
+
+      .about-hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .about-hero {
+        height: 25vh;
+      }
+
+      .about-hero h1 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .about-section {
+      padding: 0;
+      background-color: var(--light-bg);
+    }
+
+    .about-us-container {
+      display: flex;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px;
+      background-color: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-us-image {
+      flex: 1;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-right: 40px;
+    }
+
+    .about-us-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 25px;
+    }
+
+    .about-us-content {
+      flex: 1;
+      padding-right: 20px;
+    }
+
+    /* Responsive styles for about container */
+    @media (max-width: 992px) {
+      .about-us-container {
+        padding: 30px;
+      }
+
+      .about-us-image {
+        margin-right: 30px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .about-us-container {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      .about-us-image {
+        margin-right: 0;
+        margin-bottom: 30px;
+        width: 100%;
+      }
+
+      .about-us-content {
+        padding-right: 0;
+        width: 100%;
+      }
+    }
+
+    .about-us-content h2 {
+      font-size: 2.5rem;
+      font-family: var(--heading-font);
+      color: var(--deep-blue);
+      margin-bottom: 20px;
+    }
+
+    .about-us-content p {
+      font-size: 1.1rem;
+      font-family: var(--body-font);
+      line-height: 1.8;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+    }
+
+    .about-section .contact-info {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: row;
+      gap: 6rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      background-color: var(--accent-color);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-dark);
+      font-size: 1.2rem;
+    }
+    @media (max-width: 1327px) {
+      .about-section .contact-info {
+        flex-direction: column;
+        gap: 2rem;
+      }
+    }
+    /* Responsive styles for contact info */
+    @media (max-width: 992px) {
+      .about-section .contact-info {
+        gap: 3rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .about-section .contact-info {
+        flex-direction: column;
+        gap: 2rem;
+      }
+    }
+
+    .contact-details {
+      flex: 1;
+    }
+
+    .contact-details h3 {
+      font-size: 1.2rem;
+      margin: 0 0 5px;
+      font-family: var(--heading-font);
+      color: var(--deep-blue);
+    }
+
+    .contact-details p {
+      margin: 0;
+      font-size: 1rem;
+      font-family: var(--body-font);
+      color: var(--text-medium);
+    }
+  </style>
+  <body>
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- About Hero Section -->
+    <section class="about-hero">
+      <div class="container">
+        <h1>About Us</h1>
+      </div>
+    </section>
+
+    <!-- Breadcrumb Section -->
+    <div class="container mt-4 mb-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="index.html" class="text-link">Home</a>
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">About Us</li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="container">
+        <div class="about-us-container">
+          <div class="about-us-image">
+            <img
+              src="Main-Page-1st-Image-scaled.jpg"
+              alt="Ole Ike Bay Villa with Pool"
+              class="img-fluid"
+            />
+          </div>
+          <div class="about-us-content">
+            <h2>About Us</h2>
+            <p>
+              Hello from Sophie & Serena! We're two women united in elevating
+              the art of hospitality. Drawing from our passion for travel, we
+              founded Citrus & Serena Stays to redefine the vacation rental
+              experience.
+            </p>
+
+            <p>
+              Sophie, a trained Interior Designer, meticulously crafts each
+              space to ensure a blend of vibrant style, comfort, and seamless
+              integration of technology. In addition, Serena's cheerful demeanor
+              and dedication to exceptional customer service guarantee that
+              every aspect of your stay is enjoyable and stress-free.
+            </p>
+
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Phone:</h3>
+                  <p>+1 (941) 444-9349</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Email:</h3>
+                  <p>hello@citrusandserena.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script to load header and footer -->
+    <script>
+      // Load Header
+      fetch("includes/header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header-placeholder").innerHTML = data;
+        });
+
+      // Load Footer
+      fetch("includes/footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        });
+    </script>
+  </body>
+</html>

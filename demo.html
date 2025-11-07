@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Slider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .swiper {
+            width: 100%;
+            padding: 20px 0 60px 0;
+        }
+
+        .swiper-slide {
+            width: 400px;
+            opacity: 0.5;
+            transform: scale(0.85);
+            transition: all 0.3s ease;
+        }
+
+        .swiper-slide-active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .car-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .car-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .car-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .car-content {
+            padding: 25px;
+        }
+
+        .car-name {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .car-brand {
+            color: #667eea;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .car-specs {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .spec {
+            text-align: center;
+        }
+
+        .spec-value {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .spec-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .car-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #764ba2;
+            margin: 15px 0;
+        }
+
+        .btn-view {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-view:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(118, 75, 162, 0.4);
+        }
+
+        .swiper-pagination-bullet {
+            background: white;
+            opacity: 0.5;
+            width: 12px;
+            height: 12px;
+        }
+
+        .swiper-pagination-bullet-active {
+            opacity: 1;
+            background: white;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+                margin-bottom: 30px;
+            }
+
+            .swiper-slide {
+                width: 300px;
+            }
+
+            .car-image {
+                height: 200px;
+            }
+
+            .car-name {
+                font-size: 1.5rem;
+            }
+
+            .car-specs {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .swiper-slide {
+                width: 260px;
+            }
+
+            .car-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 Premium Car Collection</h1>
+        
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="car-card">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=500" alt="Tesla Model 3" class="car-image">
+                        <div class="car-content">
+                            <div class="car-brand">TESLA</div>
+                            <h2 class="car-name">Model 3</h2>
+                            <div class="car-specs">
+                                <div class="spec">
+                                    <div class="spec-value">3.1s</div>
+                                    <div class="spec-label">0-60 mph</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">358 mi</div>
+                                    <div class="spec-label">Range</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">162 mph</div>
+                                    <div class="spec-label">Top Speed</div>
+                                </div>
+                            </div>
+                            <div class="car-price">$45,990</div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="car-card">
+                        <img src="https://images.unsplash.com/photo-1617531653520-bd20c78a5d1d?w=500" alt="BMW M4" class="car-image">
+                        <div class="car-content">
+                            <div class="car-brand">BMW</div>
+                            <h2 class="car-name">M4</h2>
+                            <div class="car-specs">
+                                <div class="spec">
+                                    <div class="spec-value">3.8s</div>
+                                    <div class="spec-label">0-60 mph</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">503 hp</div>
+                                    <div class="spec-label">Power</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">180 mph</div>
+                                    <div class="spec-label">Top Speed</div>
+                                </div>
+                            </div>
+                            <div class="car-price">$74,700</div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="car-card">
+                        <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=500" alt="Mercedes AMG" class="car-image">
+                        <div class="car-content">
+                            <div class="car-brand">MERCEDES</div>
+                            <h2 class="car-name">AMG GT</h2>
+                            <div class="car-specs">
+                                <div class="spec">
+                                    <div class="spec-value">3.5s</div>
+                                    <div class="spec-label">0-60 mph</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">523 hp</div>
+                                    <div class="spec-label">Power</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">194 mph</div>
+                                    <div class="spec-label">Top Speed</div>
+                                </div>
+                            </div>
+                            <div class="car-price">$118,600</div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="car-card">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500" alt="Audi R8" class="car-image">
+                        <div class="car-content">
+                            <div class="car-brand">AUDI</div>
+                            <h2 class="car-name">R8</h2>
+                            <div class="car-specs">
+                                <div class="spec">
+                                    <div class="spec-value">3.2s</div>
+                                    <div class="spec-label">0-60 mph</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">602 hp</div>
+                                    <div class="spec-label">Power</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">205 mph</div>
+                                    <div class="spec-label">Top Speed</div>
+                                </div>
+                            </div>
+                            <div class="car-price">$158,600</div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="car-card">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500" alt="Porsche 911" class="car-image">
+                        <div class="car-content">
+                            <div class="car-brand">PORSCHE</div>
+                            <h2 class="car-name">911 Turbo</h2>
+                            <div class="car-specs">
+                                <div class="spec">
+                                    <div class="spec-value">2.6s</div>
+                                    <div class="spec-label">0-60 mph</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">640 hp</div>
+                                    <div class="spec-label">Power</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">205 mph</div>
+                                    <div class="spec-label">Top Speed</div>
+                                </div>
+                            </div>
+                            <div class="car-price">$177,900</div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="car-card">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500" alt="Lamborghini" class="car-image">
+                        <div class="car-content">
+                            <div class="car-brand">LAMBORGHINI</div>
+                            <h2 class="car-name">Huracán</h2>
+                            <div class="car-specs">
+                                <div class="spec">
+                                    <div class="spec-value">2.9s</div>
+                                    <div class="spec-label">0-60 mph</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">631 hp</div>
+                                    <div class="spec-label">Power</div>
+                                </div>
+                                <div class="spec">
+                                    <div class="spec-value">202 mph</div>
+                                    <div class="spec-label">Top Speed</div>
+                                </div>
+                            </div>
+                            <div class="car-price">$248,295</div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "coverflow",
+            grabCursor: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            coverflowEffect: {
+                rotate: 0,
+                stretch: 0,
+                depth: 100,
+                modifier: 2,
+                slideShadows: false,
+            },
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                    spaceBetween: 20
+                },
+                640: {
+                    slidesPerView: 'auto',
+                    spaceBetween: 30
+                },
+                1024: {
+                    slidesPerView: 'auto',
+                    spaceBetween: 40
+                }
+            }
+        });
+
+        // Add click event to all view buttons
+        document.querySelectorAll('.btn-view').forEach(button => {
+            button.addEventListener('click', function() {
+                const carName = this.closest('.car-card').querySelector('.car-name').textContent;
+                alert('Viewing details for: ' + carName);
+            });
+        });
+    </script>
+</body>
+</html>

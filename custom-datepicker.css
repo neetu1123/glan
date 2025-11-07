@@ -1,0 +1,83 @@
+/* Improved Datepicker Styles */
+.datepicker__wrapper {
+    font-family: var(--body-font);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    max-width: 100%;
+}
+
+.datepicker__month-day {
+    transition: all 0.2s ease;
+}
+
+.datepicker__month-day:hover {
+    background-color: rgba(171, 138, 98, 0.2);
+}
+
+.datepicker__month-day--valid {
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.datepicker__month-day--selected,
+.datepicker__month-day--first-day-selected,
+.datepicker__month-day--last-day-selected {
+    background-color: var(--accent-color) !important;
+    color: white !important;
+}
+
+.datepicker__month-day--in-range {
+    background-color: rgba(171, 138, 98, 0.3);
+}
+
+.datepicker__month-button {
+    color: var(--deep-blue);
+    transition: all 0.2s ease;
+}
+
+.datepicker__month-button:hover {
+    background-color: rgba(171, 138, 98, 0.2);
+    color: var(--deep-blue);
+}
+
+.datepicker__close-button {
+    background-color: var(--deep-blue);
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .datepicker__wrapper {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 1000;
+        background: white;
+        width: 90%;
+        max-height: 80vh;
+        overflow: auto;
+    }
+    
+    .datepicker__months {
+        flex-direction: column;
+    }
+    
+    .datepicker__month {
+        width: 100% !important;
+    }
+    
+    .datepicker__month-caption {
+        height: auto;
+        padding: 10px 0;
+    }
+    
+    .datepicker__month-day {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .datepicker__toolbar {
+        padding: 10px;
+    }
+}

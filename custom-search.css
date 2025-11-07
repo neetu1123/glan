@@ -1,0 +1,350 @@
+/* Custom styles for search bar improvements */
+
+/* Datepicker fixes */
+.datepicker {
+    z-index: 1000 !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    margin-top: 10px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+    border: 1px solid rgba(171, 138, 98, 0.3) !important;
+}
+
+.datepicker-main input.form-control {
+    cursor: pointer;
+}
+
+.datepicker__inner {
+    padding: 20px !important;
+}
+
+.datepicker__month-day--selected {
+    background-color: var(--sunset-gold) !important;
+    color: var(--text-dark) !important;
+}
+
+.datepicker__month-day--first-day-selected,
+.datepicker__month-day--last-day-selected {
+    background-color: var(--sunset-gold) !important;
+    color: var(--text-dark) !important;
+}
+
+.datepicker__month-day--in-range {
+    background-color: rgba(255, 193, 7, 0.3) !important;
+    color: var(--deep-blue) !important;
+}
+
+.datepicker__month-button {
+    color: var(--deep-blue) !important;
+    transition: all 0.2s ease;
+}
+
+.datepicker__month-button:hover {
+    background-color: rgba(11, 77, 131, 0.1) !important;
+}
+
+.datepicker__close-button {
+    background-color: var(--sunset-gold) !important;
+    color: var(--text-dark) !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+}
+
+.datepicker__close-button:hover {
+    background-color: var(--deep-blue) !important;
+    color: white !important;
+}
+
+/* Enhanced Guest Selection Dropdown */
+/* Guest selection dropdown */
+.guest-selection {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width: 100%;
+    padding: 20px;
+    z-index: 1000;
+    margin-top: 10px;
+    border: 1px solid rgba(171, 138, 98, 0.3);
+    display: none;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.guest-selection.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.guest-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.guest-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.guest-label {
+    font-weight: 500;
+    color: var(--deep-blue);
+}
+
+.guest-label small {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    margin-top: 3px;
+    font-weight: normal;
+}
+
+.guest-count {
+    display: flex;
+    align-items: center;
+}
+
+.guest-count button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    color: var(--deep-blue);
+}
+
+.guest-count button:hover {
+    background-color: var(--sunset-gold);
+    border-color: var(--sunset-gold);
+    color: var(--text-dark);
+}
+
+.guest-count button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: #f5f5f5;
+}
+
+.guest-count span {
+    margin: 0 12px;
+    min-width: 24px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.confirm-guests-btn {
+    background-color: var(--sunset-gold);
+    color: var(--text-dark);
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    width: 100%;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.confirm-guests-btn:hover {
+    background-color: var(--deep-blue);
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.guest-section {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(171, 138, 98, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.guest-section:last-child {
+    border-bottom: none;
+}
+
+.guest-type {
+    font-weight: 600;
+    color: var(--deep-blue);
+}
+
+.guest-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.guest-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--sunset-gold);
+    color: var(--text-dark);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.guest-btn:hover {
+    background-color: var(--deep-blue);
+    color: var(--text-light);
+    transform: scale(1.05);
+}
+
+.guest-count {
+    font-weight: 600;
+    font-size: 16px;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* Fixed padding for the inputs */
+.search-input-wrap {
+    position: relative;
+}
+
+.form-control {
+    padding-left: 40px !important;
+    height: auto !important;
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.search-icon .iconify {
+    color: var(--sunset-gold);
+    font-size: 24px;
+}
+
+/* Making the hidden field really hidden */
+#demo17 {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Additional search bar improvements */
+.search-container {
+    position: relative;
+}
+
+.adult-box {
+    position: relative;
+    cursor: pointer;
+}
+
+.adult-value {
+    position: relative;
+}
+
+.adult-value .iconify {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--sunset-gold);
+    font-size: 24px;
+}
+
+.adult-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.button1 {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid rgba(171, 138, 98, 0.5);
+    background: white;
+    color: var(--deep-blue);
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button1:hover {
+    background-color: var(--sunset-gold);
+    border-color: var(--sunset-gold);
+    color: var(--text-dark);
+}
+
+.gst {
+    padding-left: 40px !important;
+    cursor: pointer;
+}
+
+/* Mobile improvements */
+@media (max-width: 767px) {
+    .adult-box {
+        margin-bottom: 10px;
+    }
+    
+    .guest-selection {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        margin: 0;
+        border-radius: 12px 12px 0 0;
+        padding: 20px;
+        max-height: 70vh;
+        overflow-y: auto;
+        transform: translateY(100%);
+        z-index: 1050;
+    }
+    
+    .guest-selection.active {
+        transform: translateY(0);
+    }
+    
+    .button1 {
+        width: 36px;
+        height: 36px;
+    }
+}

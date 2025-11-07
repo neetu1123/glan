@@ -1,0 +1,631 @@
+/* Ocean View Oahu - Style Guide */
+
+/* 
+* Color Palette derived from Ocean View Oahu Logo
+* ---------------------------------------------
+*/
+
+:root {
+  /* Base Colors */
+  --white: #FFFFFF;
+  --off-white: #F5F5F0;
+  
+  /* Primary Accent Colors (Wave) */
+  --deep-blue: #0B4D83;
+  --medium-blue: #1976D2;
+  --light-blue: #64B5F6;
+  
+  /* Secondary Accent Colors */
+  --sunset-gold: #FFC107;
+  --warm-red: #E53935;
+  --hibiscus-yellow: #FFD54F;
+  --mountain-brown: #795548;
+  --palm-green: #2E7D32;
+  
+  /* Text Colors */
+  --text-dark: #424242;
+  --text-medium: #757575;
+  --text-light: #FFFFFF;
+  
+  /* Font Families */
+  --heading-font: 'Playfair Display', serif;
+  --body-font: 'Montserrat', sans-serif;
+}
+
+/* Typography Base */
+body {
+  font-family: var(--body-font);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  margin-top: 0;
+}
+
+h1 { font-size: 3rem; }    /* 48px */
+h2 { font-size: 2.5rem; }  /* 40px */
+h3 { font-size: 2rem; }    /* 32px */
+h4 { font-size: 1.5rem; }  /* 24px */
+h5 { font-size: 1.25rem; } /* 20px */
+h6 { font-size: 1rem; }    /* 16px */
+
+/* Link Styles */
+a {
+  color: var(--medium-blue);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--deep-blue);
+  text-decoration: underline;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--sunset-gold);
+  color: var(--text-dark);
+}
+
+.btn-primary:hover {
+  background-color: #E6A800;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+}
+
+.btn-secondary:hover {
+  background-color: #083B65;
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+.btn-tertiary {
+  background-color: transparent;
+  color: var(--warm-red);
+  border: 1px solid var(--warm-red);
+}
+
+.btn-tertiary:hover {
+  background-color: var(--warm-red);
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+/* Header Styles */
+header {
+  background-color: var(--white);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.nav-header ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-header li {
+  margin-left: 2rem;
+}
+
+.nav-header a {
+  color: var(--text-dark);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  position: relative;
+}
+
+.nav-header a:hover {
+  color: var(--medium-blue);
+  text-decoration: none;
+}
+
+.nav-header a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--medium-blue);
+  transition: width 0.3s ease;
+}
+
+.nav-header a:hover::after {
+  width: 100%;
+}
+
+/* Footer Styles */
+footer {
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+  padding: 3rem 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-nav h4 {
+  margin-bottom: 1rem;
+  color: var(--hibiscus-yellow);
+}
+
+.footer-nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-nav a {
+  color: var(--text-light);
+}
+
+.footer-nav a:hover {
+  color: var(--hibiscus-yellow);
+}
+
+/* General Layout Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.card {
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.75rem; }
+  
+  .nav-header {
+    flex-direction: column;
+  }
+  
+  .nav-header ul {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .nav-header li {
+    margin: 0.5rem 0;
+    text-align: center;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+  }
+  
+  .footer-nav {
+    margin-bottom: 2rem;
+  }
+}
+
+/* Card Slider Styles */
+.main-content {
+  padding: 2rem 0;
+  background-color: var(--off-white);
+}
+
+.card-slider {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-slider__background--none {
+  background-color: transparent;
+}
+
+.card-slider--content-left .card-slider__inner {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.side-spacing {
+  padding-left: 5%;
+  /* padding-right: 5%; */
+}
+
+.bottom-spacing {
+  padding-bottom: 5rem;
+}
+
+.card-slider__intro {
+  width: 100%;
+  max-width: 450px;
+  margin-right: 2rem;
+}
+
+.card-slider__intro--centered {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.icon-subtitle {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.icon-subtitle__icon {
+  margin-right: 0.75rem;
+}
+
+.icon-subtitle__text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--medium-blue);
+}
+
+.card-slider__intro-title {
+  margin-bottom: 1.5rem;
+  color: var(--deep-blue);
+}
+
+.card-slider__intro-content {
+  margin-bottom: 2rem;
+}
+
+.card-slider__intro-link .link__btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--deep-blue);
+  color: var(--text-light);
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.card-slider__intro-link .link__btn--white {
+  background-color: var(--white);
+  color: var(--deep-blue);
+  border: 1px solid var(--deep-blue);
+}
+
+.card-slider__intro-link .link__btn:hover {
+  background-color: var(--medium-blue);
+  text-decoration: none;
+}
+
+.card-slider__intro-link .link__btn--white:hover {
+  background-color: var(--off-white);
+}
+
+.card-slider__intro-link i {
+  margin-left: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.card-slider__intro-link .link__btn:hover i {
+  transform: translateX(4px);
+}
+
+.swiper-wrapper-container {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+
+.swiper {
+  width: 100%;
+  overflow: visible;
+}
+
+.swiper-wrapper {
+  box-sizing: border-box;
+}
+
+.swiper-slide {
+  height: auto;
+}
+
+.card-slider__card-img {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.card-slider__image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card-slider__card-img:hover img {
+  transform: scale(1.05);
+}
+
+.card-slider__card-content {
+  padding: 1rem 0;
+}
+
+.card-slider__card-title {
+  margin-bottom: 0.5rem;
+}
+
+.card-slider__card-title a {
+  color: var(--deep-blue);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.card-slider__card-title a:hover {
+  color: var(--medium-blue);
+}
+
+.card-slider__card-link .link__text {
+  display: inline-flex;
+  align-items: center;
+  color: var(--medium-blue);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.card-slider__card-link .link__text--tertiary {
+  color: var(--warm-red);
+}
+
+.card-slider__card-link .link__text:hover {
+  color: var(--deep-blue);
+  text-decoration: none;
+}
+
+.card-slider__card-link i {
+  margin-left: 0.25rem;
+  transition: transform 0.3s ease;
+}
+
+.card-slider__card-link .link__text:hover i {
+  transform: translateX(4px);
+}
+
+/* Custom navigation arrows */
+.custom-arrows {
+  position: absolute;
+  right: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 1rem;
+  z-index: 10;
+}
+
+.custom-arrow {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.custom-arrow:hover {
+  background-color: var(--off-white);
+  transform: scale(1.1);
+}
+
+.custom-arrow svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.custom-arrow-prev svg {
+  transform: rotate(0deg);
+}
+
+.custom-arrow-next svg {
+  transform: rotate(0deg);
+}
+
+/* Swiper specific styles */
+.swiper-button-prev,
+.swiper-button-next {
+  display: none; /* Hide default arrows */
+}
+
+/* Additional styles for smooth sliding */
+.swiper-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.swiper-slide {
+  transition-property: transform, opacity;
+}
+
+/* Ensure proper layout on card slides */
+.swiper-slide {
+  height: auto; /* Allow slides to size based on content */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Media query for mobile */
+@media (max-width: 768px) {
+  .custom-arrows {
+    right: 1rem;
+    gap: 0.5rem;
+  }
+  
+  .custom-arrow {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+/* Icon from css.gg */
+.gg-arrow-right {
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+.gg-arrow-right::after,
+.gg-arrow-right::before {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  position: absolute;
+  right: 4px;
+}
+.gg-arrow-right::after {
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  transform: rotate(45deg);
+  top: 5px;
+}
+.gg-arrow-right::before {
+  width: 16px;
+  height: 2px;
+  bottom: 8px;
+  background: currentColor;
+}
+
+/* Responsive Styles for Card Slider */
+@media (max-width: 1024px) {
+  .card-slider--content-left .card-slider__inner {
+    flex-direction: column;
+  }
+  
+  .card-slider__intro {
+    width: 100%;
+    max-width: 100%;
+    margin-right: 0;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .side-spacing {
+    padding-left: 1rem;
+    /* padding-right: 1rem; */
+  }
+  
+  .card-slider__image img {
+    height: 250px;
+  }
+  
+  .bottom-spacing {
+    padding-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-slider__image img {
+    height: 200px;
+  }
+  
+  .custom-arrow {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  
+  .custom-arrow svg {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+}
+
+/* Additional Swiper-specific styles */
+.swiper-wrapper-container {
+  width: 100%;
+  position: relative;
+}
+
+.swiper-slide {
+  height: auto;
+  transition: opacity 0.3s ease;
+}
+
+/* Ensure Swiper slides maintain consistent height */
+.swiper-container {
+  height: auto;
+}
+
+/* Ensure proper spacing between slides */
+.swiper-slide {
+  padding-right: 0; /* Let Swiper handle the spacing */
+}
+
+/* For better performance */
+.swiper-wrapper {
+  will-change: transform;
+}
